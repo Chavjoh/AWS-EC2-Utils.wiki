@@ -14,6 +14,7 @@ Don't forget to prefix all the following command with ```vm``` to call the wrapp
 | define | vmId imageId instanceType [securityGroup] | Define a template file to manage a virtual machine (VM). Create if necessary the security group |
 | clone | newVmId vmId | Clone a VM Template file |
 | start | vmId | Start a VM |
+| reboot | vmId | Reboot a VM
 | stop | vmId | Stop a VM |
 | stopall | - | Stop all VMs |
 | kill | vmId | Terminate a VM |
@@ -44,6 +45,14 @@ You must have done the following steps on the server side :
 	- Run a shell file on the VM with ``vm run ubuntu14.04 myShell.sh ubuntu``
 	- Stop the VM with ``vm stop ubuntu14.04``
 	- Terminate the VM with ``vm kill ubuntu14.04``
+
+## Virtual machine image (AMI)
+You can find some AMI list on:
+* [AWS Marketplace](https://aws.amazon.com/marketplace)
+* [Ubuntu](http://cloud-images.ubuntu.com/locator/ec2/)
+* [Amazon Linux](https://aws.amazon.com/fr/amazon-linux-ami/)
+* [CentOS](https://wiki.centos.org/Cloud/AWS)
+* [Debian Jessie](https://wiki.debian.org/Cloud/AmazonEC2Image/Jessie)
 
 ## Virtual machine life cycle
 ```
